@@ -1,15 +1,16 @@
 [project]
 name = "apkleaks-cn"
-description = "Scanning APK file for URIs, endpoints & secrets."
+description = "Enhanced version of ApkLeaks with improved regex rules, 32 new HaE patterns, and customizable jadx path for Chinese users."
 readme = "README.md"
-authors = [{ name = "dwisiswant0", email = "me@dw1.io" , name = "ThestaRY" }]
+authors = [{ name = "ThestaRY", email = "thestary@hotmail.com"}]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Natural Language :: English",
     "Topic :: Security",
     "Topic :: Utilities",
 ]
-license = { text = "Apache License 2.0" }
+
+license = { text = "MIT" }
 requires-python = ">=3.8"
 dynamic = ["dependencies", "version"]
 
@@ -17,7 +18,7 @@ dynamic = ["dependencies", "version"]
 apkleaks = "apkleaks.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/dwisiswant0/apkleaks/"
+Homepage = "https://github.com/ThestaRY7/apkleaks-cn/"
 
 [tool.setuptools.dynamic]
 version = { file = "VERSION" }
